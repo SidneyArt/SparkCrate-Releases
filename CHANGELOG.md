@@ -2,6 +2,16 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.22](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.22)
+
+### 项目栏更容易调节
+
+从图标栏向右拉，先停在默认宽度。再往右拉一段，或松开后重新拖动，即可调节宽度。展开后项目和操作靠左排列，头像旁可查看账号信息。主机配置已移到左下角齿轮菜单。
+
+### Easier sidebar resizing
+
+Pull the icon rail to the right to open it at a comfortable width. Pull farther or release and drag again to resize. Projects and controls now align to the left, with account details beside your avatar. Find host settings in the gear menu.
+
 ## [v0.2.21](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.21)
 
 ### 可收起的项目栏
