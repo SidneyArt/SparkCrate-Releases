@@ -2,6 +2,24 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.21](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.21)
+
+### 可收起的项目栏
+
+向右轻拉左侧分隔线即可查看项目名称，继续拖动调整宽度，向左拖回纯图标。双击切换，重新展开时恢复上次宽度。
+
+### 从工作区检查更新
+
+点击左下角齿轮，选择「检查更新」。新版通知支持后台下载，准备就绪后可以自己选择重启时间。「关于」页集中展示版本、更新进度、历史说明和使用教程。
+
+### Adjustable project sidebar
+
+Pull the divider slightly to reveal project names. Keep dragging to resize, or drag left to collapse to icons. Double-click to switch. The sidebar remembers its width.
+
+### Check for updates from the workspace
+
+Choose Check for updates from the settings menu. Download in the background and restart when convenient. About now includes update progress, release history and tutorials.
+
 ## [v0.2.20](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.20)
 
 ### 在画布上接着改 PSD
