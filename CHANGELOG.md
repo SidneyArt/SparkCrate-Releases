@@ -2,6 +2,24 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.20](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.20)
+
+### 在画布上接着改 PSD
+
+选中一个图层或组，或者把它拖进对话，请支持工作区工具的 Agent 删除、移动、改名或调整显隐。调整排版时也可以移动同级图层。查看改动清单，点「应用」后在画布上检查效果。整批修改只进入当前草稿，按一次 Ctrl+Z 即可撤销。
+
+### 本机文件更新
+
+在其他软件里保存画稿后，如果你只在 SparkCrate 中查看或选择了图层，画布会自动更新。已有本地修改时，可以保留当前编辑并导出副本，也可以重新加载文件。
+
+### Edit PSD layers on the canvas
+
+Select a layer or group, or drag it into chat. Agents with workspace tools can delete, move, rename, show or hide it and reposition sibling layers. Review the changes and select Apply to update the draft. Press Ctrl+Z once to undo the batch. The original stays intact.
+
+### Local file updates
+
+The canvas refreshes when another app saves the file and you have only viewed or selected layers. If you have local edits, you can keep editing and export a copy or reload the updated file.
+
 ## [v0.2.19](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.19)
 
 ### 从其他客户端接着聊
