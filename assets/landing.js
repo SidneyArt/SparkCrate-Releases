@@ -108,9 +108,20 @@
     const availW = scaler.clientWidth;
     if (!availW) return;
     const narrow = matchMedia('(max-width: 680px)').matches;
-    const hero = scaler.closest('[data-demo="hero"]');
-    const w = narrow ? hero ? 468 : 614 : designW;
-    const h = narrow && hero ? 566 : designH;
+    // Reflow each phone demo at its actual width. Keep the height stable across presets.
+    const demo = scaler.closest('[data-demo]')?.dataset.demo;
+    const compactHero = !narrow && demo==='hero' && matchMedia('(max-width:960px)').matches;
+    const w = narrow ? Math.max(340, Math.min(availW, 520)) : compactHero ? 850 : designW;
+    const phoneHeights = {
+      hero: 580 + (isZh ? 0 : 20),
+      library: 596,
+      psd: Math.round(w * .5625) + 366,
+      cut: Math.round(w * .5625) + 356,
+      board: 380,
+      '3d': Math.round(w * .78) + 106,
+      play: Math.round(w * .56) + 236,
+    };
+    const h = narrow ? phoneHeights[demo] || designH : compactHero ? 490 : designH;
     const scale = availW / w;
     win.style.width = w + 'px';
     win.style.height = h + 'px';
@@ -292,31 +303,31 @@
       reset();
       pill.setAttribute('aria-pressed','false');
       field.textContent = T('搜索资产、标签…','Search assets, tags…');
-      schedule(() => { cursor.classList.add('approach'); glow.setAttribute('data-near',''); }, 850);
-      schedule(() => { cursor.classList.add('pressed'); }, 1410);
-      pulseClick(pill,schedule,1410,260);
+      schedule(() => { cursor.classList.add('approach'); glow.setAttribute('data-near',''); }, 350);
+      schedule(() => { cursor.classList.add('pressed'); }, 910);
+      pulseClick(pill,schedule,910,260);
       schedule(() => {
         pill.setAttribute('aria-pressed','true');
         bar.classList.add('semantic-on');
         field.textContent = T('描述或粘贴图片…','Describe or paste an image…');
-      }, 1510);
-      schedule(() => cursor.classList.remove('approach','pressed'), 1920);
-      schedule(() => glow.removeAttribute('data-near'), 2080);
-      schedule(() => typeText(field,phrase,schedule,{ startMs:0, charMs:1650/phrase.length, caret:true }), 2310);
+      }, 1010);
+      schedule(() => cursor.classList.remove('approach','pressed'), 1330);
+      schedule(() => glow.removeAttribute('data-near'), 1420);
+      schedule(() => typeText(field,phrase,schedule,{ startMs:0, charMs:1180/phrase.length, caret:true }), 1470);
       schedule(() => {
         field.textContent = phrase;
         grid.classList.add('retrieving');
         libraryEdge.setAttribute('data-searching','');
         start();
-      }, 4200);
+      }, 2790);
       for (let i=0;i<count;i++) {
-        schedule(() => reveal(i), 4810 + 365*i);
+        schedule(() => reveal(i), 3120 + 275*i);
       }
       schedule(() => {
         libraryEdge.removeAttribute('data-searching');
         grid.classList.remove('retrieving');
         finish();
-      }, 5070 + 365*(count-1));
+      }, 3380 + 275*(count-1));
     }
     return {reset,play};
   }
@@ -394,7 +405,7 @@
         chip: T('云端邮差 · 资产检索', 'Sky Post · Search'),
         prompt:T('怎么用 AI 模式找图？','How do I use AI search?'),
         steps:[],
-        reply:T('点搜索框里的「AI 模式」，输入画面描述，比如“海鹦送信的绘本插画”。选中一张图，右侧就能查看详情。','Click AI mode and describe an image, like “Puffin mail story illustrations”. Select a result to see its details.'),
+        reply:T('点搜索框里的「AI 模式」，输入画面描述，比如“海鹦送信的绘本插画”。选中一张图就能查看详情。','Click AI mode and describe an image, like “Puffin mail story illustrations”. Select a result to see its details.'),
         badge: T('资产库 · 语义搜图', 'Library · AI Search')
       },
       psd: {...backgroundHelp,badge:T('PSD · 背景预览','PSD · Sky preview')},
@@ -404,7 +415,7 @@
 
     createAutoShowcase(heroDemo, {
       presets: ['library', 'psd', 'cut', 'play'],
-      durationMs: [9800,6000,6000,15800],
+      durationMs: [7100,4400,4400,11600],
       onApply(key, { schedule }) {
         const d = heroData[key];
         if (!d) return;
@@ -588,7 +599,7 @@
 
     createAutoShowcase(libDemo, {
       presets: ['semantic', 'similar', 'agent-ref'],
-      durationMs: [8700,5800,5800],
+      durationMs: [6500,3600,4900],
       onApply(key, { schedule }) {
         search.reset();
         cards.forEach(c => c.style.order = '');
@@ -774,10 +785,10 @@
     }
     createAutoShowcase(psdDemo,{
       presets:['ai-sky','recompose-centre','recompose-macro','explode-layers'],
-      durationMs:6200,
+      durationMs:[5000,4300,4300,4000],
       onFrame(key,ms){
         if (key!=='ai-sky') return;
-        const t = Math.min(1,Math.max(0,(ms-1300)/3600));
+        const t = Math.min(1,Math.max(0,(ms-1300)/3000));
         viewport.style.setProperty('--wipe', (48+28*Math.sin(t*2*Math.PI))+'%');
       },
       onApply(key,{schedule}){
@@ -841,7 +852,7 @@
       }
     };
     createAutoShowcase(cutDemo,{
-      presets:['swap-clip','audio-duck','vertical-cut'],durationMs:5600,
+      presets:['swap-clip','audio-duck','vertical-cut'],durationMs:4400,
       onApply(key,{schedule}){
         animateAgentLog(cutDemo,presets[key],key==='vertical-cut'?fn=>schedule(fn,420):schedule);
         const swap=key==='swap-clip', portrait=key==='vertical-cut';
@@ -923,7 +934,7 @@
     const obs=new ResizeObserver(align);
     [inner,...Object.values(nodes)].forEach(el=>obs.observe(el));
     createAutoShowcase(boardDemo,{
-      presets:['derive-clay','derive-figurine','trace-lineage'],durationMs:5000,
+      presets:['derive-clay','derive-figurine','trace-lineage'],durationMs:[3500,3500,3100],
       onApply(key,{schedule}){
         const trace=key==='trace-lineage';
         const start=key==='derive-clay';
@@ -954,7 +965,7 @@
     const badge=$('.revision-bar span',demo);
     const action=$('.revision-bar b',demo);
     createAutoShowcase(versions,{
-      presets:['wipe','restore'],durationMs:[6200,5300],
+      presets:['wipe','restore'],durationMs:[4500,3600],
       onApply(key,{schedule}){
         draft.hidden=true;
         demo.classList.remove('is-restored','is-restoring');
@@ -972,7 +983,7 @@
         }
       },
       onFrame(key,ms){
-        const t=Math.min(1,Math.max(0,(ms-500)/5100));
+        const t=Math.min(1,Math.max(0,(ms-350)/3700));
         const x=key==='wipe'?50+32*Math.sin(t*2*Math.PI):50;
         demo.style.setProperty('--divide',x+'%');
       }
@@ -1002,7 +1013,7 @@
     flight.className='project-flight';
     flight.alt='';
     const motion=matchMedia('(prefers-reduced-motion: reduce)');
-    const flightMs=640, stepMs=flightMs+310;
+    const flightMs=500, stepMs=flightMs+200;
     let period, targets, delay;
     let index=0, time=0, last=0, frame=0, visible=false, paused=motion.matches;
     let sources, cards, selected, panel, notes, arrived;
@@ -1160,10 +1171,10 @@
         const files=all('.model-files img',panel);
         sources.push(...files);
         targets.push(...files.map(()=>2));
-        delay=1100;
+        delay=800;
       }
       const settled=delay+targets.length*stepMs;
-      period=settled+3200;
+      period=settled+2500;
       selected=null;
       arrived=-1;
       time=motion.matches || (paused && panel.id!=='project-sky') ? settled : 0;
@@ -1288,12 +1299,22 @@
       const bounds=viewport.getBoundingClientRect();
       pointer={id:event.pointerId,x:event.clientX,y:event.clientY,w:bounds.width,h:bounds.height,yaw:turn,pitch:tilt};
       viewport.setPointerCapture(event.pointerId);
+      if(event.pointerType==='touch' && matchMedia('(max-width:680px)').matches){
+        pointer.waitForSwipe=true;
+        return;
+      }
       viewport.classList.add('is-dragging');
       holdPose();
       scheduleDraw();
     });
     viewport.addEventListener('pointermove',event=>{
       if(pointer?.id!==event.pointerId)return;
+      if(pointer.waitForSwipe){
+        const dx=Math.abs(event.clientX-pointer.x), dy=Math.abs(event.clientY-pointer.y);
+        if(dx<6 || dy>=dx) return;
+        pointer.waitForSwipe=false;
+        viewport.classList.add('is-dragging');
+      }
       rotate(pointer.yaw-(event.clientX-pointer.x)*Math.PI*2/pointer.w,
              pointer.pitch+(event.clientY-pointer.y)*Math.PI*.85/pointer.h);
     });
@@ -1398,7 +1419,7 @@
       }
     }
     const playback=createAutoShowcase(studioDemo,{
-      presets:['channels','pbr','wireframe','matcap'], durationMs:[7600,6500,5400,5400],
+      presets:['channels','pbr','wireframe','matcap'], durationMs:[5100,4500,3800,3800],
       frameLimit(){
         if(!masks.hidden && decoding)return 0;
         // Do not let a slow first WebGL draw consume the comparison hold.
@@ -1440,7 +1461,7 @@
           draw();
           return;
         }
-        const length=key==='pbr'?6500:5400;
+        const length=key==='pbr'?4500:3800;
         if(!viewer || poseHeld || (ms-last<40 && ms<length))return;
         last=ms;
         const t=Math.max(0,ms-start)/(length-start);
@@ -1516,10 +1537,10 @@
       steps:[],
       reply:T('点设备图标，选 iPhone 18 Pro Max，切到横屏。看看商店和背包有没有被遮住。','Open the device menu, choose iPhone 18 Pro Max and rotate to landscape. Check the shop and backpack.')
     };
-    const base=hero?3300:0;
+    const base=hero?2100:0;
     if(key==='galaxy')device('android');
     else if(key==='element-note')device('ios');
-    else { device('desk'); schedule(()=>device('ios'),1450); }
+    else { device('desk'); schedule(()=>device('ios'),950); }
     if(key!=='element-note')animateAgentLog(scope,info,schedule);
     if(!annotate)return;
     const at=(ms,run)=>schedule(run,base+ms);
@@ -1534,23 +1555,23 @@
       },fn=>schedule(fn,250));
       phase('tool');
     });
-    at(700,()=>phase('inspect'));
-    at(1380,()=>phase('target'));
-    at(2580,()=>{
+    at(420,()=>phase('inspect'));
+    at(1100,()=>phase('target'));
+    at(1910,()=>{
       phase('note');
-      typeText(get('.farm-note-text'),prompt,schedule,{startMs:170,charMs:Math.floor(1820/prompt.length),caret:true});
+      typeText(get('.farm-note-text'),prompt,schedule,{startMs:170,charMs:Math.floor(1350/prompt.length),caret:true});
     });
-    at(5100,()=>phase('send'));
-    at(5860,()=>{
+    at(3740,()=>phase('send'));
+    at(4320,()=>{
       phase('draft');
       $('[data-agent-prompt]',scope).textContent=prompt;
       get('.farm-hint').textContent=T('批注已加入会话草稿 · 等待发送','Note attached to draft · Ready to send');
     });
-    at(7020,()=>{
+    at(5080,()=>{
       phase('submit');
       get('.farm-hint').textContent=T('发送批注 ↑','Send note ↑');
     });
-    at(7460,()=>{
+    at(5460,()=>{
       phase('sent');
       ref.hidden=false;
       animateAgentLog(scope,{
@@ -1558,11 +1579,11 @@
         reply:T('商店按钮已引用新图标，金币和种子的代码未改动。','Updated the shop icon reference. Gold and seed logic is unchanged.')
       },schedule);
     });
-    at(9020,()=>phase('done'));
+    at(6630,()=>phase('done'));
   }
   const playDemo=$('[data-demo="play"]');
   if(playDemo)createAutoShowcase(playDemo,{
-    presets:['phone-frame','galaxy','element-note'],durationMs:[4900,4000,12500],
+    presets:['phone-frame','galaxy','element-note'],durationMs:[3800,3200,9500],
     onApply(key,{schedule}){farmScene(playDemo,key,schedule);}
   });
 
