@@ -2,6 +2,20 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.24](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.24)
+
+### 在主预览区对比版本
+
+在资源详情中切换列表或缩略图，任选两次提交，或直接对照尚未保存的画面。图片、PSD 和 3D 模型支持并排、叠加和擦拭，文本会标出增删行。点击全屏放大查看，退出后接着编辑。
+
+本机 Git 和 SVN 项目可以预览、对比超过 256 MiB 的历史 PSD。齿轮菜单中的「外观设置」直达主题页面。操作提示悬浮在当前区域底部，画布保持原位。
+
+### Compare revisions in the main preview
+
+Switch between a list and thumbnails in file history. Compare any two revisions or check unsaved edits against a commit. View images, PSD files and 3D models side by side, overlay them or drag a divider. Text comparisons highlight added and removed lines. Expand the preview to fill the window and return to your edits.
+
+Local Git and SVN projects can preview and compare historical PSD files larger than 256 MiB. Appearance opens directly from the gear menu. Feedback floats near the bottom of the active pane without shifting the canvas.
+
 ## [v0.2.23](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.23)
 
 ### 查看每份文件的提交历史
