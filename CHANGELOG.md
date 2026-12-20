@@ -2,6 +2,20 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.25](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.25)
+
+### AI 制作同名文件自动编号
+
+在本机项目中选择「保存为新资源」时，如果目录里已有同名文件，SparkCrate 会自动使用下一个可用编号，保留原文件。之前因重名未能入库的成品，可以从制作记录中重新保存，无需再次生成。
+
+资产库的 AI 搜索现在可以分别调整描述、标签和向量相似度对结果排序的影响。
+
+### Automatic numbering for new assets
+
+When you save an AI result as a new asset in a local project, SparkCrate adds the next available number if the name is taken. Existing files stay intact. If a name conflict blocked an earlier save, open the result in your creation history and save it again without regenerating it.
+
+You can also adjust how much descriptions, tags and vector similarity influence the order of AI search results in the asset library.
+
 ## [v0.2.24](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.24)
 
 ### 在主预览区对比版本
