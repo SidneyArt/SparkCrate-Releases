@@ -2,6 +2,20 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.23](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.23)
+
+### 查看每份文件的提交历史
+
+Git 与 SVN 项目的缩略图右上角显示文件版本。选中文件，在资源详情查看提交、对比内容、另存或恢复。恢复前会先备份。日常保存和纯改名保持原编号，提交内容更改才会递增。
+
+分层编辑器可以直接保存通过检查的 PSD 和 PSB。AI 制作默认保留原稿。会话标签统一了底色，选中项带浅蓝描边。主题切换移到了账号旁的齿轮菜单。
+
+### File history in the asset library
+
+In Git and SVN projects, thumbnails show each file’s version. Select a file to inspect commits, compare, save a copy or restore a revision with a backup. Only committed content changes advance the number.
+
+Save supported PSD and PSB edits directly after verification. AI creation keeps the original by default. Session tabs share a background with a blue outline on the active tab. Theme controls are in the gear menu beside your account.
+
 ## [v0.2.22](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.22)
 
 ### 项目栏更容易调节
