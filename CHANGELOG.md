@@ -2,6 +2,16 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.26](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.26)
+
+### 手机扫码预览 HTML
+
+扫码后可以先核对文件名和来源，再点「开始预览」。支持全屏的浏览器会尝试全屏显示，其他浏览器可以直接在当前页面预览。选择「取消」不会加载作品。
+
+### Preview HTML on your phone
+
+Scan the code and check the filename and source before you tap **Start preview**. The preview requests fullscreen and opens in the current tab if fullscreen is unavailable. Tap **Cancel** to leave the file unopened.
+
 ## [v0.2.25](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.25)
 
 ### AI 制作同名文件自动编号
