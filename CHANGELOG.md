@@ -2,6 +2,16 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.27](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.27)
+
+### 打开模板就能找素材
+
+六套新建模板自带标签和离线检索索引。在资产库打开「AI 模式」，试试搜索「港口夜晚的灯光」或「南瓜发芽」，也可以按标签组合筛选。无需先配置模型或等待向量生成。你自己添加或修改的文件仍按原来的搜索设置处理。
+
+### Search the sample projects offline
+
+All six templates now include tags and a local search index. Create a new project from a template, turn on AI mode and try “sleeping cat” or “red scarf”. You can also combine tag filters. Your search settings still apply to files you add or change.
+
 ## [v0.2.26](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.26)
 
 ### 手机扫码预览 HTML
