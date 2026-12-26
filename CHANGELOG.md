@@ -2,6 +2,26 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.29](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.29)
+
+### 从工作区直接更新
+
+- 左下角齿轮上方新增更新按钮。点击检查新版本，下载时可随时查看进度或取消。验证通过后，保存工作再点「立即重启更新」，也可以稍后再装。
+- Chrome 网页采集和 Photoshop 资产面板移至「应用设置 → 桌面插件」。看图标选择工具，按「安装指南」逐步加载和配对。Photoshop 面板仍在试用，请先用副本验证。
+- 在「应用设置 → 常规」单独开启命令行。先复制连接命令到 PowerShell 运行，再按提示粘贴连接码。编辑权限需要单独开启。
+- 打开代码和美术混合的大目录时，可先浏览首批素材。批量索引减少了重复读写，内存紧张时会缩小批次和缓存。工作区重载时跳过重复的启动动画。
+- 深色开屏改用工作区的灰色底色，保留标志本身的颜色。
+- Windows 安装图标改用白底。升级时修复仍指向旧图标的快捷方式。如需重新创建桌面图标，可在「应用设置 → 常规」恢复。已取消的任务栏固定请在 Windows 中重新固定。
+
+### Update directly from the workspace
+
+- Check for updates above the settings gear at the bottom left. View progress or cancel a download there. After verification, save your work and choose **Restart and update** or come back later.
+- Find the Chrome web clipper and Photoshop asset panel under **App settings → Desktop plugins**. Each has its own logo and setup guide. The Photoshop panel is experimental. Try it on a copy first.
+- Enable the command line separately under **App settings → General**. Copy the command into PowerShell, run it and paste the code at the prompt. Editing requires a separate opt-in.
+- Browse the first assets while large mixed projects are indexing. Batch processing reduces repeated work. Smaller batches and caches help when memory is low. Reloading the workspace skips the repeat launch animation.
+- The dark launch screen now matches the workspace background. The logo keeps its original colors.
+- The Windows app icon now has a white background. Upgrades repair shortcuts pointing to older icons. Restore the desktop shortcut from **App settings → General**. If a taskbar pin is already missing, pin the running app again in Windows.
+
 ## [v0.2.28](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.28)
 
 ### 边整理资产，边看代码
