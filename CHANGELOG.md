@@ -2,6 +2,28 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.30](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.30)
+
+### 保存工作区布局，简化本机工具接入
+
+- 点左上角标志下的「管理工作区布局」，给当前排列取名保存。可随时恢复分栏、标签和侧栏宽度。切换布局保留打开的文档、终端和制作草稿。
+- 在分层编辑与其他面板之间切换时保留撤销记录，隐藏后释放空闲的图层渲染缓存。
+- 在「应用设置 → 桌面插件」打开 Chrome 或 Photoshop 开关，插件会找到当前项目，无需复制连接码。已用过 1.0 版插件的用户，请移除旧版，再从「打开插件目录」提供的位置加载新版一次。Photoshop 面板仍在试用。
+- 在「应用设置 → 常规」开启命令行。安装版会尝试注册 sparkcrate 命令，新开终端运行 sparkcrate status 即可查看当前项目。默认只读，可直接切换编辑权限。请只在可信的本机账户下启用这些工具。
+- 日常使用时收起更新图标。点左下角齿轮即可检查更新。发现新版后，再从左下角下载、查看进度或重启更新。
+- 拖动资产库目录栏的右边线即可收成图标栏或重新展开，双击也能切换。顶部路径显示实际文件夹名，较深的路径可从省略号逐级跳转。
+- 修复 AI 制作里项目参考图被压成窄条、上下遮挡的问题。横图和竖图都能按比例完整显示。
+
+### Save workspace layouts and connect local tools with a switch
+
+- Choose Manage workspace layouts below the logo to save and restore panel groups, tabs and sidebar widths for each project. Open documents, terminals and AI Studio drafts stay available.
+- Switching away from a layered document keeps its undo history and releases idle rendering resources.
+- Enable Chrome or Photoshop under App settings → Desktop plugins. The plugin finds the current project automatically. If you used version 1.0, remove the old plugin and load the new one once from Open plugin folder. The Photoshop panel is still experimental.
+- Enable the CLI under App settings → General. The installer edition tries to register the sparkcrate command. Run sparkcrate status in a new terminal. Access starts as read-only and you can change editing permission in place. Only enable tools on a trusted local account.
+- Check for updates from the bottom-left gear. A shortcut appears when a new version is available. Use it to download, check progress or restart.
+- Drag or double-click the library sidebar divider to switch between folders and icons. The path now starts with the actual folder name. Use the ellipsis to jump to a parent in a deep hierarchy.
+- AI Studio now shows project references at their original aspect ratio. Thumbnails and filenames no longer overlap.
+
 ## [v0.2.29](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.29)
 
 ### 从工作区直接更新
