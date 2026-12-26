@@ -2,6 +2,28 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.28](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.28)
+
+### 边整理资产，边看代码
+
+- 在「视图」里试试等高行或瀑布流。拖动标签到面板四边继续拆分，拖到中间合并，双击可暂时放大。
+- 选择 Unreal、Unity 或 Godot 工程根目录，可只读浏览支持的素材和源码。大目录分批显示，跳过常见引擎缓存。已有 Git 仓库可查看改动和历史。
+- 用同格式文件替换素材时，确认后保留原路径，旧稿可从「信息 → 找回备份」下载。
+- 在普通 Git 或 SVN 工程中，可以按路径、代码、美术和冲突筛选变更，在预览内用 Ctrl+F 跨页查找。提交包含被筛选隐藏的文件时会先提醒。
+- 白板选文件和套用步骤模板时，可以在大目录里搜索素材。保存 Markdown 时会保留当前模式。英文界面导出模型预览图时会保留 PNG 后缀。
+- 新建「窗畔晨昏」示例时，工作室会更快显示首帧。修复像素农场切换窄屏时按钮短暂错位的问题。已有项目文件保持原样。
+- 在本机项目面板的「＋ → 扩展与命令行」中，可以连接 Chrome 网页采集扩展、Photoshop 试用面板或本机 CLI。Chrome 和 Photoshop 需要手动加载扩展，Photoshop 请先在副本上试用。CLI 默认只浏览和控制界面，编辑需单独开启。
+
+### Organize assets alongside code
+
+- Choose Justified or Masonry in View. Drop a tab along an edge to split again, or in the center to group tabs. Double-click to maximize a panel.
+- Open Unreal, Unity or Godot project folders read-only to browse supported artwork and source files. Large folders appear in batches, skipping common engine caches. Existing Git repositories include changes and history.
+- Replace a file with another of the same format while keeping its path. Recover the original under Info → Recover backup.
+- Filter Git and SVN changes by path, code, art or conflicts. Use Ctrl+F inside a preview to find code across pages. Review a warning before committing files hidden by a filter.
+- Search large folders when adding files to a board or reusing a step template. Keep your current mode when saving Markdown. Model preview exports now keep the PNG extension in English.
+- New copies of the interior studio render their first frame faster. The pixel farm start button stays aligned when the window narrows. Existing project files are unchanged.
+- In a local project, open **+ → Extensions and CLI** for the Chrome web clipper, the experimental Photoshop panel or the local CLI. Load the extensions manually and try Photoshop on a copy first. CLI sessions start with browsing and view controls. Editing requires a separate opt-in.
+
 ## [v0.2.27](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.27)
 
 ### 打开模板就能找素材
