@@ -2,6 +2,24 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.32](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.32)
+
+### 浏览资产库路径和切换工作区布局
+
+- 资产库顶部可以后退和前进，也可按 Alt+← 和 Alt+→。切换目录、收藏和最近添加后，能回到刚刚浏览的位置。
+- 路径栏用斜杠分隔各级目录，当前文件夹加粗。点击上级文件夹可直接跳转，点击当前文件夹可在左侧目录中定位。窄窗口中可从「…」查看省略的层级。
+- 打开项目后，点击左下角头像，选择「管理工作区布局」。可以直接在浮窗里保存或切换布局。原来左上角的布局图标已移除，之前保存的布局仍可使用。
+- 「加载」与「保存」现在上下对齐。自定义布局旁的垃圾桶用于删除，删除和同名覆盖都需要确认。按 Esc 可以取消。
+- 首次打开互动模板时，优先载入预览页，其余素材继续在后台索引。
+
+### Navigate the asset library and switch workspace layouts
+
+- Use Back and Forward in the asset library or press Alt+← and Alt+→. Return to your previous scroll position in folders, Favorites and Recently added.
+- Slashes separate folders in the path. The current folder appears in bold. Click a parent to go there or the current folder to reveal it in the sidebar. Open “…” to reach hidden folders in a narrow pane.
+- Open a project, click your avatar in the bottom-left corner and choose Manage workspace layouts. Save or switch layouts in a dialog without leaving your project. The old top-left button is gone. Your saved layouts are still available.
+- Load and Save now line up. Use the trash icon to remove a custom layout. You can confirm a deletion or overwrite in the same row, or press Esc to cancel.
+- When you first open an interactive template, its preview page loads first while other assets continue indexing.
+
 ## [v0.2.31](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.31)
 
 ### 从头像进入设置，直接下载更新
