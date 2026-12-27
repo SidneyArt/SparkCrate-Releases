@@ -2,6 +2,22 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.31](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.31)
+
+### 从头像进入设置，直接下载更新
+
+- 点击左下角头像即可进入应用设置、外观设置、主机配置或检查更新。菜单底部显示账户信息，点击即可管理账户。
+- 有新版时，点头像上方的箭头就会在后台下载。下载中可查看进度或取消，校验完成后再点同一位置重启更新。未保存的工作仍会受到保护。
+- 在「应用设置 → 桌面插件」点击「安装到 Photoshop」，重新打开 Photoshop，选择「窗口 → 扩展（旧版）→ SparkCrate」。也可从安装指南使用 Creative Cloud 安装。两种方式都无需开发工具。保存后立即关闭文档时，面板会保留尚未同步的改动供你重新打开。
+- Chrome 网页采集可以直接定位扩展文件夹。首次使用仍需在 Chrome 的扩展程序页开启开发者模式并加载扩展。安装与当前项目的访问权限分开控制。
+
+### Settings under your avatar and quicker updates
+
+- Click the bottom-left avatar for app settings, appearance, host settings and updates. Manage your account from the bottom of the menu.
+- When a new version is available, click the arrow above your avatar to download in the background. Click during a download to check progress or cancel it. Once verified, click again to restart. Unsaved work is still protected.
+- Open App settings → Desktop plugins and choose Install in Photoshop. Restart Photoshop and open Window → Extensions (Legacy) → SparkCrate. A Creative Cloud installer is also available in the setup guide. No developer tools are required. If you close a document immediately after saving it, the panel lets you reopen unsynced edits.
+- Chrome setup now selects the extension folder for you. To finish, enable Developer mode and load the extension on Chrome’s Extensions page. Project access is controlled separately.
+
 ## [v0.2.30](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.30)
 
 ### 保存工作区布局，简化本机工具接入
