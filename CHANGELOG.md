@@ -2,6 +2,22 @@
 
 [前往下载](https://github.com/SidneyArt/SparkCrate-Releases/releases/latest) · [返回使用说明](./README.md)
 
+## [v0.2.33](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.33)
+
+### 在 Photoshop 里看图、编辑和保存
+
+- 修复了 Windows 版 Photoshop 面板打开后只显示灰色的问题。已安装旧面板的用户可从头像进入「应用设置 → 桌面插件」，在 Adobe Photoshop 卡片上点「更新面板」，然后重新启动 Photoshop。
+- 面板默认展示大图网格。可按文件夹浏览，输入名称、标签或图层名筛选，也可切回列表。Windows 面板支持调节缩略图大小，点放大镜可以先预览，点图片直接打开临时副本。
+- 打开文档后，底部才显示保存操作。选择「另存到项目」可指定目录和文件名，确认覆盖时保留旧版本。
+- 修复了部分 Photoshop 保存操作无法触发同步的问题。勾选同步后，请等面板显示「已同步」再关闭文档。若过早关闭最后一个文档，重新打开 Windows 面板可找回仍在本机的未同步副本。
+
+### Browse and edit images in Photoshop
+
+- Fixed a blank grey panel in Photoshop for Windows. If you already installed the panel, open your avatar menu, choose App settings → Desktop plugins, click Update panel on the Adobe Photoshop card and restart Photoshop.
+- Browse folders in a thumbnail gallery, filter by name, tag or layer as you type, or switch to the list. On Windows, adjust thumbnail size, preview an image with the magnifier or click the image to open a temporary copy.
+- Save controls appear when a document is open. Use Save as to choose a folder and file name. Replacing a file keeps a backup.
+- Fixed missed saves in some Photoshop sessions. If you opt in to sync, wait for “Synced” before closing a document. If you close the last document too soon, reopen the Windows panel to recover any unsynced copy still on disk.
+
 ## [v0.2.32](https://github.com/SidneyArt/SparkCrate-Releases/releases/tag/v0.2.32)
 
 ### 浏览资产库路径和切换工作区布局
